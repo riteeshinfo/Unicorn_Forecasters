@@ -1,0 +1,1 @@
+Company names were matched from objects_clean.csv using the exact id key. All 6105 US20 company IDs matched. company_name is display metadata, not an ML model feature. Existing Company dropdown supports searching names and IDs. Re-run neo4j_import.py after configuring Aura to set c.name on company nodes. Never commit .streamlit/secrets.toml.

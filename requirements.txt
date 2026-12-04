@@ -1,0 +1,10 @@
+streamlit>=1.35,<2
+pandas>=2.2,<3
+numpy>=2,<3
+scikit-learn==1.6.1
+shap>=0.46,<0.51
+joblib>=1.4
+plotly>=5.20,<7
+neo4j>=5.20,<7
+networkx>=3,<4
+openpyxl>=3.1

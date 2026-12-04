@@ -1,0 +1,13 @@
+.streamlit/secrets.toml
+.env
+__pycache__/
+.venv/
+*.pyc
+.streamlit/secrets.toml
+.env
+.env.*
+venv/
+.venv/
+final_dashboard_venv/
+__pycache__/
+.DS_Store
